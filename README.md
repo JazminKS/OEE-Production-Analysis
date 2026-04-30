@@ -93,11 +93,11 @@ Se identificaron tres factores críticos:
 
 ## 🔗 Enlaces
 
-📊 Dashboard Tableau: [AÑADE TU LINK]
+📊 Dashboard Tableau: [[Ver Dashboard OEE](https://public.tableau.com/app/profile/jazmin.sanchez8559/viz/OEE_Production_Dashboard/OEE)]
 
 ## Visualizaciones del análisis
 
-A continuación, se muestra la visualización final para este estudio:
+A continuación, se muestra el dashboard final desarrollado:
 
-![Dashboard Tableau](Imagenes_Presentación/epidemiologia.png)
+![Dashboard Tableau](Imagenes/Dashboard_OEE.png)
 
